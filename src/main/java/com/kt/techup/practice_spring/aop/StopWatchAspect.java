@@ -17,7 +17,7 @@ public class StopWatchAspect {
 	// 4. Target: Advice가 적용되는 객체 (Bean)
 	// 5. Weaving: Advice를 Target에 적용하는 과정
 
-	@Around("execution(* com.kt.techup.practice_spring.aop.*Service.*(..))")
+	@Around("execution(* com.kt.techup.practice_spring.aop.NoticeService.*(..))")
 	public Object measure(ProceedingJoinPoint joinPoint) throws Throwable {
 		StopWatch stopWatch = new StopWatch();
 
